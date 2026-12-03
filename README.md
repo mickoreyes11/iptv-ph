@@ -1,5 +1,6 @@
 # iptv-ph
 Philippine Channel IPTV Playlist
+link: https://raw.githubusercontent.com/mickoreyes11/iptv-ph/refs/heads/main/README.md
 
 All the working channels as of 3 Dec:
 A2Z,
