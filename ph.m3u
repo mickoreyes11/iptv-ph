@@ -1,41 +1,43 @@
-#EXTINF:-1 tvg-id="a2z" group-title="Local PH",A2Z
-http://136.239.173.2:6610/001/2/ch00000090990000001087/manifest.mpd
+#EXTM3U
 
-#EXTINF:-1 tvg-id="gma-tv" group-title="Local PH",GMA TV
-http://136.158.97.2:6610/001/2/ch00000090990000001093/manifest.mpd
+#EXTINF:-1 group-title="Local PH",A2Z
+http://136.239.173.2:6610/001/2/ch00000090990000001087/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqHRrK8UUahwItHhKpXgPXKytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001176&contentid=ch00000000000000001176&videoid=ch00000090990000001087&recommendtype=0&userid=1287297673984&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=U4DB4Z0H2EXXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 
-#EXTINF:-1 tvg-id="kapamilya-channel" group-title="Local PH",Kapamilya Channel
-http://136.239.173.2:6610/001/2/ch00000090990000001286/manifest.mpd
+#EXTINF:-1 group-title="Local PH",GMA TV
+http://136.158.97.2:6610/001/2/ch00000090990000001093/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BoLvT86fM74ocVChyFS93HUytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001214&contentid=ch00000000000000001214&videoid=ch00000090990000001093&recommendtype=0&userid=1084724632836&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=FGE3OISG4KGXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+
+#EXTINF:-1 group-title="Local PH",Kapamilya Channel
+http://136.239.173.2:6610/001/2/ch00000090990000001286/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Bqw65FFCygtQMRRIUPF0xuXytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001694&contentid=ch00000000000000001694&videoid=ch00000090990000001286&recommendtype=0&userid=1004802317138&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=CCJLYZ04O9IXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 
 #EXTINF:-1 tvg-id="heart-of-asia" tvg-logo="https://static.wikia.nocookie.net/russel/images/6/60/Heart_of_Asia_Logo_2020.png" group-title="Local PH",GMA Heart of Asia
 https://nokotan.anhkz.fr/channel/n13585467/index.m3u8?q=0842d25e3217cafb3fddf9cd0dfe0a1e
 
-#EXTINF:-1 tvg-id="cinemaone" group-title="Movies",CinemaONE
-http://136.158.97.2:6610/001/2/ch00000090990000001283/manifest.mpd
+#EXTINF:-1 group-title="Movies",CinemaONE
+http://136.158.97.2:6610/001/2/ch00000090990000001283/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Br2cQyuTRlDkHeiqeVidUqqytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001548&contentid=ch00000000000000001548&videoid=ch00000090990000001283&recommendtype=0&userid=1041236685526&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=852NEU8T1ZOXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 
-#EXTINF:-1 tvg-id="cinemo" tvg-logo="https://iyadtv.pages.dev/images/cinemo__57.png" group-title="Movies",Cinemo
+#EXTINF:-1 tvg-logo="https://iyadtv.pages.dev/images/cinemo__57.png" group-title="Movies",Cinemo
 https://d1bail49udbz1k.cloudfront.net/out/v1/78e282e04f0944f3ad0aa1db7a1be645/index_3.m3u8
 
-#EXTINF:-1 tvg-id="movieboxph" tvg-logo="https://iyadtv.pages.dev/images/movieboxph_171.png" group-title="Movies",MovieBox PH
+#EXTINF:-1 tvg-logo="https://iyadtv.pages.dev/images/movieboxph_171.png" group-title="Movies",MovieBox PH
 https://183.giatvcdn.com/giatvplayout7/giatv-210731/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-id="startvph" tvg-logo="https://iyadtv.pages.dev/images/star_tv_philippines_242.png" group-title="Movies",Star TV Philippines
+#EXTINF:-1 tvg-logo="https://iyadtv.pages.dev/images/star_tv_philippines_242.png" group-title="Movies",Star TV Philippines
 https://183.giatvcdn.com/giatvplayout7/giatv-208168/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-id="moviesphere" tvg-logo="https://iyadtv.pages.dev/images/movie-sphere2.png" group-title="Movies",MovieSphere
+#EXTINF:-1 tvg-logo="https://iyadtv.pages.dev/images/movie-sphere2.png" group-title="Movies",MovieSphere
 https://mediapackage-ms-source.fullscreen.nz/index_5.m3u8
 
-#EXTINF:-1 tvg-id="onesports" group-title="Sports",OneSports HD
-http://136.239.158.18:6610/001/2/ch00000090990000001083/manifest.mpd
+#EXTINF:-1 group-title="Sports",OneSports HD
+http://136.239.158.18:6610/001/2/ch00000090990000001083/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BpiZhzOAmsfItUIS2UHXxD0ytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001173&contentid=ch00000000000000001173&videoid=ch00000090990000001083&recommendtype=0&userid=1797679327850&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=RCAJM4IFILAXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 
-#EXTINF:-1 tvg-id="animax" tvg-logo="https://iyadtv.pages.dev/images/animax.svg" group-title="Anime",Animax
+#EXTINF:-1 tvg-logo="https://iyadtv.pages.dev/images/animax.svg" group-title="Anime",Animax
 https://cdn3.wewatch.asia/b3A9WTJsa1BUazNNVFJHUXpsRE1qWTBNRFEzTkRBNU9URkRORUl3TVRWR01VWkVRakV6Sm5OMFBXeHBkbVVtYzNSNVBXaHNjdyUzZCUzZCZ0b2s9Njk3YmU0ODE1ZWNiNjc2ZjBhNjk2ZTNjNzZhMWRiM2U2YTA5YzYyOCZkZXZpZD1kY2ZhZWZhNzNhNjM4ZGZhMmNjZGM2M2VmNzUyZTVjNw==/1080P_h264_master.m3u8
 
-#EXTINF:-1 tvg-id="cartoon-network" group-title="Kids",Cartoon Network
+#EXTINF:-1 group-title="Kids",Cartoon Network
 https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
 
-#EXTINF:-1 tvg-id="nickelodeon-pluto" group-title="Kids",Nickelodeon Pluto
+#EXTINF:-1 group-title="Kids",Nickelodeon Pluto
 https://jmp2.uk/plu-5ca673e0d0bd6c2689c94ce3.m3u8
 
-#EXTINF:-1 tvg-id="3rstv" tvg-logo="https://iyadtv.pages.dev/images/3rstv.svg" group-title="Entertainment",3RSTV
+#EXTINF:-1 tvg-logo="https://iyadtv.pages.dev/images/3rstv.svg" group-title="Entertainment",3RSTV
 https://183.giatvcdn.com/giatvplayout7/giatv-210631/tracks-v1a1/mono.ts.m3u8
